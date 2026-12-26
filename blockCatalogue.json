@@ -1,0 +1,6162 @@
+[
+    {
+        "Name": "Acacia Fence",
+        "Letters": [
+            "A",
+            "F"
+        ]
+    },
+    {
+        "Name": "Acacia Fence Gate",
+        "Letters": [
+            "A",
+            "F",
+            "G"
+        ]
+    },
+    {
+        "Name": "Acacia Leaves",
+        "Letters": [
+            "A",
+            "L"
+        ]
+    },
+    {
+        "Name": "Acacia Log",
+        "Letters": [
+            "A",
+            "L"
+        ]
+    },
+    {
+        "Name": "Acacia Planks",
+        "Letters": [
+            "A",
+            "P"
+        ]
+    },
+    {
+        "Name": "Acacia Shelf",
+        "Letters": [
+            "A",
+            "S"
+        ]
+    },
+    {
+        "Name": "Acacia Slab",
+        "Letters": [
+            "A",
+            "S"
+        ]
+    },
+    {
+        "Name": "Acacia Stairs",
+        "Letters": [
+            "A",
+            "S"
+        ]
+    },
+    {
+        "Name": "Acacia Wood",
+        "Letters": [
+            "A",
+            "W"
+        ]
+    },
+    {
+        "Name": "Ancient Debris",
+        "Letters": [
+            "A",
+            "D"
+        ]
+    },
+    {
+        "Name": "Andesite",
+        "Letters": [
+            "A"
+        ]
+    },
+    {
+        "Name": "Andesite Slab",
+        "Letters": [
+            "A",
+            "S"
+        ]
+    },
+    {
+        "Name": "Andesite Stairs",
+        "Letters": [
+            "A",
+            "S"
+        ]
+    },
+    {
+        "Name": "Andesite Wall",
+        "Letters": [
+            "A",
+            "W"
+        ]
+    },
+    {
+        "Name": "Anvil",
+        "Letters": [
+            "A"
+        ]
+    },
+    {
+        "Name": "Azalea Leaves",
+        "Letters": [
+            "A",
+            "L"
+        ]
+    },
+    {
+        "Name": "Bamboo Fence",
+        "Letters": [
+            "B",
+            "F"
+        ]
+    },
+    {
+        "Name": "Bamboo Fence Gate",
+        "Letters": [
+            "B",
+            "F",
+            "G"
+        ]
+    },
+    {
+        "Name": "Bamboo Mosaic",
+        "Letters": [
+            "B",
+            "M"
+        ]
+    },
+    {
+        "Name": "Bamboo Mosaic Slab",
+        "Letters": [
+            "B",
+            "M",
+            "S"
+        ]
+    },
+    {
+        "Name": "Bamboo Mosaic Stairs",
+        "Letters": [
+            "B",
+            "M",
+            "S"
+        ]
+    },
+    {
+        "Name": "Bamboo Planks",
+        "Letters": [
+            "B",
+            "P"
+        ]
+    },
+    {
+        "Name": "Bamboo Shelf",
+        "Letters": [
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Bamboo Slab",
+        "Letters": [
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Bamboo Stairs",
+        "Letters": [
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Barrel",
+        "Letters": [
+            "B"
+        ]
+    },
+    {
+        "Name": "Basalt",
+        "Letters": [
+            "B"
+        ]
+    },
+    {
+        "Name": "Beacon",
+        "Letters": [
+            "B"
+        ]
+    },
+    {
+        "Name": "Bee Nest",
+        "Letters": [
+            "B",
+            "N"
+        ]
+    },
+    {
+        "Name": "Beehive",
+        "Letters": [
+            "B"
+        ]
+    },
+    {
+        "Name": "Big Dripleaf",
+        "Letters": [
+            "B",
+            "D"
+        ]
+    },
+    {
+        "Name": "Birch Fence",
+        "Letters": [
+            "B",
+            "F"
+        ]
+    },
+    {
+        "Name": "Birch Fence Gate",
+        "Letters": [
+            "B",
+            "F",
+            "G"
+        ]
+    },
+    {
+        "Name": "Birch Leaves",
+        "Letters": [
+            "B",
+            "L"
+        ]
+    },
+    {
+        "Name": "Birch Log",
+        "Letters": [
+            "B",
+            "L"
+        ]
+    },
+    {
+        "Name": "Birch Planks",
+        "Letters": [
+            "B",
+            "P"
+        ]
+    },
+    {
+        "Name": "Birch Shelf",
+        "Letters": [
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Birch Slab",
+        "Letters": [
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Birch Stairs",
+        "Letters": [
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Birch Wood",
+        "Letters": [
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Black Bed",
+        "Letters": [
+            "B"
+        ]
+    },
+    {
+        "Name": "Black Carpet",
+        "Letters": [
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Black Concrete",
+        "Letters": [
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Black Concrete Powder",
+        "Letters": [
+            "B",
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Black Concrete Slab",
+        "Letters": [
+            "B",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Black Concrete Stairs",
+        "Letters": [
+            "B",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Black Glazed Terracotta",
+        "Letters": [
+            "B",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Black Shulker Box",
+        "Letters": [
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Black Stained Glass",
+        "Letters": [
+            "B",
+            "S",
+            "G"
+        ]
+    },
+    {
+        "Name": "Black Terracotta",
+        "Letters": [
+            "B",
+            "T"
+        ]
+    },
+    {
+        "Name": "Black Wool",
+        "Letters": [
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Black Wool Slab",
+        "Letters": [
+            "B",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Black Wool Stairs",
+        "Letters": [
+            "B",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Blackstone",
+        "Letters": [
+            "B"
+        ]
+    },
+    {
+        "Name": "Blackstone Slab",
+        "Letters": [
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Blackstone Stairs",
+        "Letters": [
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Blackstone Wall",
+        "Letters": [
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Blast Furnace",
+        "Letters": [
+            "B",
+            "F"
+        ]
+    },
+    {
+        "Name": "Block of Amethyst",
+        "Letters": [
+            "B",
+            "A"
+        ]
+    },
+    {
+        "Name": "Block of Bamboo",
+        "Letters": [
+            "B"
+        ]
+    },
+    {
+        "Name": "Block of Coal",
+        "Letters": [
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Block of Copper",
+        "Letters": [
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Block of Diamond",
+        "Letters": [
+            "B",
+            "D"
+        ]
+    },
+    {
+        "Name": "Block of Emerald",
+        "Letters": [
+            "B",
+            "E"
+        ]
+    },
+    {
+        "Name": "Block of Gold",
+        "Letters": [
+            "B",
+            "G"
+        ]
+    },
+    {
+        "Name": "Block of Iron",
+        "Letters": [
+            "B",
+            "I"
+        ]
+    },
+    {
+        "Name": "Block of Lapis Lazuli",
+        "Letters": [
+            "B",
+            "L"
+        ]
+    },
+    {
+        "Name": "Block of Netherite",
+        "Letters": [
+            "B",
+            "N"
+        ]
+    },
+    {
+        "Name": "Block of Quartz",
+        "Letters": [
+            "B",
+            "Q"
+        ]
+    },
+    {
+        "Name": "Block of Raw Copper",
+        "Letters": [
+            "B",
+            "R",
+            "C"
+        ]
+    },
+    {
+        "Name": "Block of Raw Gold",
+        "Letters": [
+            "B",
+            "R",
+            "G"
+        ]
+    },
+    {
+        "Name": "Block of Raw Iron",
+        "Letters": [
+            "B",
+            "R",
+            "I"
+        ]
+    },
+    {
+        "Name": "Block of Redstone",
+        "Letters": [
+            "B",
+            "R"
+        ]
+    },
+    {
+        "Name": "Block of Resin",
+        "Letters": [
+            "B",
+            "R"
+        ]
+    },
+    {
+        "Name": "Block of Stripped Bamboo",
+        "Letters": [
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Blue Bed",
+        "Letters": [
+            "B"
+        ]
+    },
+    {
+        "Name": "Blue Carpet",
+        "Letters": [
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Blue Concrete",
+        "Letters": [
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Blue Concrete Powder",
+        "Letters": [
+            "B",
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Blue Concrete Slab",
+        "Letters": [
+            "B",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Blue Concrete Stairs",
+        "Letters": [
+            "B",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Blue Glazed Terracotta",
+        "Letters": [
+            "B",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Blue Ice",
+        "Letters": [
+            "B",
+            "I"
+        ]
+    },
+    {
+        "Name": "Blue Shulker Box",
+        "Letters": [
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Blue Stained Glass",
+        "Letters": [
+            "B",
+            "S",
+            "G"
+        ]
+    },
+    {
+        "Name": "Blue Terracotta",
+        "Letters": [
+            "B",
+            "T"
+        ]
+    },
+    {
+        "Name": "Blue Wool",
+        "Letters": [
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Blue Wool Slab",
+        "Letters": [
+            "B",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Blue Wool Stairs",
+        "Letters": [
+            "B",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Bone Block",
+        "Letters": [
+            "B"
+        ]
+    },
+    {
+        "Name": "Bookshelf",
+        "Letters": [
+            "B"
+        ]
+    },
+    {
+        "Name": "Brain Coral Block",
+        "Letters": [
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Brick Slab",
+        "Letters": [
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Brick Stairs",
+        "Letters": [
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Brick Wall",
+        "Letters": [
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Bricks",
+        "Letters": [
+            "B"
+        ]
+    },
+    {
+        "Name": "Brittle Ice",
+        "Letters": [
+            "B",
+            "I"
+        ]
+    },
+    {
+        "Name": "Brown Bed",
+        "Letters": [
+            "B"
+        ]
+    },
+    {
+        "Name": "Brown Carpet",
+        "Letters": [
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Brown Concrete",
+        "Letters": [
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Brown Concrete Powder",
+        "Letters": [
+            "B",
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Brown Concrete Slab",
+        "Letters": [
+            "B",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Brown Concrete Stairs",
+        "Letters": [
+            "B",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Brown Glazed Terracotta",
+        "Letters": [
+            "B",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Brown Mushroom Block",
+        "Letters": [
+            "B",
+            "M"
+        ]
+    },
+    {
+        "Name": "Brown Shulker Box",
+        "Letters": [
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Brown Stained Glass",
+        "Letters": [
+            "B",
+            "S",
+            "G"
+        ]
+    },
+    {
+        "Name": "Brown Terracotta",
+        "Letters": [
+            "B",
+            "T"
+        ]
+    },
+    {
+        "Name": "Brown Wool",
+        "Letters": [
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Brown Wool Slab",
+        "Letters": [
+            "B",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Brown Wool Stairs",
+        "Letters": [
+            "B",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Bubble Coral Block",
+        "Letters": [
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Cactus",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Cake",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Calcite",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Calcite Pillar",
+        "Letters": [
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Calcite Slab",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Calcite Stairs",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Calcite Wall",
+        "Letters": [
+            "C",
+            "W"
+        ]
+    },
+    {
+        "Name": "Calibrated Sculk Sensor",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Campfire",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Cartography Table",
+        "Letters": [
+            "C",
+            "T"
+        ]
+    },
+    {
+        "Name": "Carved Pumpkin",
+        "Letters": [
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Cauldron",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Cave Vines",
+        "Letters": [
+            "C",
+            "V"
+        ]
+    },
+    {
+        "Name": "Chest",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Cherry Fence",
+        "Letters": [
+            "C",
+            "F"
+        ]
+    },
+    {
+        "Name": "Cherry Fence Gate",
+        "Letters": [
+            "C",
+            "F",
+            "G"
+        ]
+    },
+    {
+        "Name": "Cherry Leaves",
+        "Letters": [
+            "C",
+            "L"
+        ]
+    },
+    {
+        "Name": "Cherry Log",
+        "Letters": [
+            "C",
+            "L"
+        ]
+    },
+    {
+        "Name": "Cherry Planks",
+        "Letters": [
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Cherry Shelf",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cherry Slab",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cherry Stairs",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cherry Wood",
+        "Letters": [
+            "C",
+            "W"
+        ]
+    },
+    {
+        "Name": "Chipped Anvil",
+        "Letters": [
+            "C",
+            "A"
+        ]
+    },
+    {
+        "Name": "Chiseled Bookshelf",
+        "Letters": [
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Chiseled Cinnabar",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Chiseled Copper",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Chiseled Deepslate",
+        "Letters": [
+            "C",
+            "D"
+        ]
+    },
+    {
+        "Name": "Chiseled Nether Bricks",
+        "Letters": [
+            "C",
+            "N",
+            "B"
+        ]
+    },
+    {
+        "Name": "Chiseled Packed Ice",
+        "Letters": [
+            "C",
+            "P",
+            "I"
+        ]
+    },
+    {
+        "Name": "Chiseled Polished Blackstone",
+        "Letters": [
+            "C",
+            "P",
+            "B"
+        ]
+    },
+    {
+        "Name": "Chiseled Quartz Block",
+        "Letters": [
+            "C",
+            "Q",
+            "B"
+        ]
+    },
+    {
+        "Name": "Chiseled Red Sandstone",
+        "Letters": [
+            "C",
+            "R",
+            "S"
+        ]
+    },
+    {
+        "Name": "Chiseled Resin Bricks",
+        "Letters": [
+            "C",
+            "R",
+            "B"
+        ]
+    },
+    {
+        "Name": "Chiseled Sandstone",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Chiseled Soulshale",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Chiseled Stone Bricks",
+        "Letters": [
+            "C",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Chiseled Sulfur",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Chiseled Tuff",
+        "Letters": [
+            "C",
+            "T"
+        ]
+    },
+    {
+        "Name": "Chiseled Tuff Bricks",
+        "Letters": [
+            "C",
+            "T",
+            "B"
+        ]
+    },
+    {
+        "Name": "Chorus Plant",
+        "Letters": [
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Cinnabar",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Cinnabar Brick Slab",
+        "Letters": [
+            "C",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cinnabar Brick Stairs",
+        "Letters": [
+            "C",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cinnabar Brick Wall",
+        "Letters": [
+            "C",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Cinnabar Bricks",
+        "Letters": [
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Cinnabar Slab",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cinnabar Stairs",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cinnabar Wall",
+        "Letters": [
+            "C",
+            "W"
+        ]
+    },
+    {
+        "Name": "Clay",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Coal Ore",
+        "Letters": [
+            "C",
+            "O"
+        ]
+    },
+    {
+        "Name": "Coarse Dirt",
+        "Letters": [
+            "C",
+            "D"
+        ]
+    },
+    {
+        "Name": "Cobbled Deepslate",
+        "Letters": [
+            "C",
+            "D"
+        ]
+    },
+    {
+        "Name": "Cobbled Deepslate Slab",
+        "Letters": [
+            "C",
+            "D",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cobbled Deepslate Stairs",
+        "Letters": [
+            "C",
+            "D",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cobbled Deepslate Wall",
+        "Letters": [
+            "C",
+            "D",
+            "W"
+        ]
+    },
+    {
+        "Name": "Cobblestone",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Cobblestone Slab",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cobblestone Stairs",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cobblestone Wall",
+        "Letters": [
+            "C",
+            "W"
+        ]
+    },
+    {
+        "Name": "Cobweb",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Composter",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Copper Bulb",
+        "Letters": [
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Copper Chest",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Copper Golem Statue",
+        "Letters": [
+            "C",
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Copper Grate",
+        "Letters": [
+            "C",
+            "G"
+        ]
+    },
+    {
+        "Name": "Copper Lantern",
+        "Letters": [
+            "C",
+            "L"
+        ]
+    },
+    {
+        "Name": "Copper Ore",
+        "Letters": [
+            "C",
+            "O"
+        ]
+    },
+    {
+        "Name": "Cracked Deepslate Bricks",
+        "Letters": [
+            "C",
+            "D",
+            "B"
+        ]
+    },
+    {
+        "Name": "Cracked Deepslate Tiles",
+        "Letters": [
+            "C",
+            "D",
+            "T"
+        ]
+    },
+    {
+        "Name": "Cracked Nether Bricks",
+        "Letters": [
+            "C",
+            "N",
+            "B"
+        ]
+    },
+    {
+        "Name": "Cracked Polished Blackstone Bricks",
+        "Letters": [
+            "C",
+            "P",
+            "B"
+        ]
+    },
+    {
+        "Name": "Cracked Stone Bricks",
+        "Letters": [
+            "C",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Crafter",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Crafting Table",
+        "Letters": [
+            "C",
+            "T"
+        ]
+    },
+    {
+        "Name": "Creaking Heart",
+        "Letters": [
+            "C",
+            "H"
+        ]
+    },
+    {
+        "Name": "Creeper Head",
+        "Letters": [
+            "C",
+            "H"
+        ]
+    },
+    {
+        "Name": "Crimson Fence",
+        "Letters": [
+            "C",
+            "F"
+        ]
+    },
+    {
+        "Name": "Crimson Fence Gate",
+        "Letters": [
+            "C",
+            "F",
+            "G"
+        ]
+    },
+    {
+        "Name": "Crimson Hyphae",
+        "Letters": [
+            "C",
+            "H"
+        ]
+    },
+    {
+        "Name": "Crimson Nylium",
+        "Letters": [
+            "C",
+            "N"
+        ]
+    },
+    {
+        "Name": "Crimson Planks",
+        "Letters": [
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Crimson Shelf",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Crimson Slab",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Crimson Stairs",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Crying Obsidian",
+        "Letters": [
+            "C",
+            "O"
+        ]
+    },
+    {
+        "Name": "Cut Copper",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Cut Copper Slab",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cut Copper Stairs",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cut Red Sandstone",
+        "Letters": [
+            "C",
+            "R",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cut Red Sandstone Slab",
+        "Letters": [
+            "C",
+            "R",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cut Sandstone",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cut Sandstone Slab",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cyan Bed",
+        "Letters": [
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Cyan Carpet",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Cyan Concrete",
+        "Letters": [
+            "C"
+        ]
+    },
+    {
+        "Name": "Cyan Concrete Powder",
+        "Letters": [
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Cyan Concrete Slab",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cyan Concrete Stairs",
+        "Letters": [
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cyan Glazed Terracotta",
+        "Letters": [
+            "C",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Cyan Shulker Box",
+        "Letters": [
+            "C",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Cyan Stained Glass",
+        "Letters": [
+            "C",
+            "S",
+            "G"
+        ]
+    },
+    {
+        "Name": "Cyan Terracotta",
+        "Letters": [
+            "C",
+            "T"
+        ]
+    },
+    {
+        "Name": "Cyan Wool",
+        "Letters": [
+            "C",
+            "W"
+        ]
+    },
+    {
+        "Name": "Cyan Wool Slab",
+        "Letters": [
+            "C",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Cyan Wool Stairs",
+        "Letters": [
+            "C",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Damaged Anvil",
+        "Letters": [
+            "D",
+            "A"
+        ]
+    },
+    {
+        "Name": "Dark Oak Fence",
+        "Letters": [
+            "D",
+            "O",
+            "F"
+        ]
+    },
+    {
+        "Name": "Dark Oak Fence Gate",
+        "Letters": [
+            "D",
+            "O",
+            "F",
+            "G"
+        ]
+    },
+    {
+        "Name": "Dark Oak Leaves",
+        "Letters": [
+            "D",
+            "O",
+            "L"
+        ]
+    },
+    {
+        "Name": "Dark Oak Log",
+        "Letters": [
+            "D",
+            "O",
+            "L"
+        ]
+    },
+    {
+        "Name": "Dark Oak Planks",
+        "Letters": [
+            "D",
+            "O",
+            "P"
+        ]
+    },
+    {
+        "Name": "Dark Oak Shelf",
+        "Letters": [
+            "D",
+            "O",
+            "S"
+        ]
+    },
+    {
+        "Name": "Dark Oak Slab",
+        "Letters": [
+            "D",
+            "O",
+            "S"
+        ]
+    },
+    {
+        "Name": "Dark Oak Stairs",
+        "Letters": [
+            "D",
+            "O",
+            "S"
+        ]
+    },
+    {
+        "Name": "Dark Oak Wood",
+        "Letters": [
+            "D",
+            "O",
+            "W"
+        ]
+    },
+    {
+        "Name": "Dark Prismarine",
+        "Letters": [
+            "D",
+            "P"
+        ]
+    },
+    {
+        "Name": "Dark Prismarine Slab",
+        "Letters": [
+            "D",
+            "P",
+            "S"
+        ]
+    },
+    {
+        "Name": "Dark Prismarine Stairs",
+        "Letters": [
+            "D",
+            "P",
+            "S"
+        ]
+    },
+    {
+        "Name": "Daylight Detector",
+        "Letters": [
+            "D"
+        ]
+    },
+    {
+        "Name": "Dead Brain Coral Block",
+        "Letters": [
+            "D",
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Dead Bubble Coral Block",
+        "Letters": [
+            "D",
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Dead Fire Coral Block",
+        "Letters": [
+            "D",
+            "F",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Dead Horn Coral Block",
+        "Letters": [
+            "D",
+            "H",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Dead Tube Coral Block",
+        "Letters": [
+            "D",
+            "T",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Decorated Pot",
+        "Letters": [
+            "D",
+            "P"
+        ]
+    },
+    {
+        "Name": "Deepslate",
+        "Letters": [
+            "D"
+        ]
+    },
+    {
+        "Name": "Deepslate Brick Slab",
+        "Letters": [
+            "D",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Deepslate Brick Stairs",
+        "Letters": [
+            "D",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Deepslate Brick Wall",
+        "Letters": [
+            "D",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Deepslate Bricks",
+        "Letters": [
+            "D",
+            "B"
+        ]
+    },
+    {
+        "Name": "Deepslate Coal Ore",
+        "Letters": [
+            "D",
+            "C",
+            "O"
+        ]
+    },
+    {
+        "Name": "Deepslate Copper Ore",
+        "Letters": [
+            "D",
+            "C",
+            "O"
+        ]
+    },
+    {
+        "Name": "Deepslate Diamond Ore",
+        "Letters": [
+            "D",
+            "O"
+        ]
+    },
+    {
+        "Name": "Deepslate Emerald Ore",
+        "Letters": [
+            "D",
+            "E",
+            "O"
+        ]
+    },
+    {
+        "Name": "Deepslate Gold Ore",
+        "Letters": [
+            "D",
+            "G",
+            "O"
+        ]
+    },
+    {
+        "Name": "Deepslate Iron Ore",
+        "Letters": [
+            "D",
+            "I",
+            "O"
+        ]
+    },
+    {
+        "Name": "Deepslate Lapis Lazuli Ore",
+        "Letters": [
+            "D",
+            "L",
+            "O"
+        ]
+    },
+    {
+        "Name": "Deepslate Redstone Ore",
+        "Letters": [
+            "D",
+            "R",
+            "O"
+        ]
+    },
+    {
+        "Name": "Deepslate Tile Slab",
+        "Letters": [
+            "D",
+            "T",
+            "S"
+        ]
+    },
+    {
+        "Name": "Deepslate Tile Stairs",
+        "Letters": [
+            "D",
+            "T",
+            "S"
+        ]
+    },
+    {
+        "Name": "Deepslate Tile Wall",
+        "Letters": [
+            "D",
+            "T",
+            "W"
+        ]
+    },
+    {
+        "Name": "Deepslate Tiles",
+        "Letters": [
+            "D",
+            "T"
+        ]
+    },
+    {
+        "Name": "Diamond Ore",
+        "Letters": [
+            "D",
+            "O"
+        ]
+    },
+    {
+        "Name": "Diorite",
+        "Letters": [
+            "D"
+        ]
+    },
+    {
+        "Name": "Diorite Slab",
+        "Letters": [
+            "D",
+            "S"
+        ]
+    },
+    {
+        "Name": "Diorite Stairs",
+        "Letters": [
+            "D",
+            "S"
+        ]
+    },
+    {
+        "Name": "Diorite Wall",
+        "Letters": [
+            "D",
+            "W"
+        ]
+    },
+    {
+        "Name": "Dirt",
+        "Letters": [
+            "D"
+        ]
+    },
+    {
+        "Name": "Dirt Path",
+        "Letters": [
+            "D",
+            "P"
+        ]
+    },
+    {
+        "Name": "Dispenser",
+        "Letters": [
+            "D"
+        ]
+    },
+    {
+        "Name": "Dragon Egg",
+        "Letters": [
+            "D",
+            "E"
+        ]
+    },
+    {
+        "Name": "Dragon Head",
+        "Letters": [
+            "D",
+            "H"
+        ]
+    },
+    {
+        "Name": "Dried Ghast",
+        "Letters": [
+            "D",
+            "G"
+        ]
+    },
+    {
+        "Name": "Dried Kelp Block",
+        "Letters": [
+            "D",
+            "K",
+            "B"
+        ]
+    },
+    {
+        "Name": "Dripstone Block",
+        "Letters": [
+            "D",
+            "B"
+        ]
+    },
+    {
+        "Name": "Dropper",
+        "Letters": [
+            "D"
+        ]
+    },
+    {
+        "Name": "Emerald Ore",
+        "Letters": [
+            "E",
+            "O"
+        ]
+    },
+    {
+        "Name": "Enchanting Table",
+        "Letters": [
+            "E",
+            "T"
+        ]
+    },
+    {
+        "Name": "End Stone",
+        "Letters": [
+            "E",
+            "S"
+        ]
+    },
+    {
+        "Name": "End Stone Brick Slab",
+        "Letters": [
+            "E",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "End Stone Brick Stairs",
+        "Letters": [
+            "E",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "End Stone Brick Wall",
+        "Letters": [
+            "E",
+            "S",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "End Stone Bricks",
+        "Letters": [
+            "E",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Ender Chest",
+        "Letters": [
+            "E",
+            "C"
+        ]
+    },
+    {
+        "Name": "Exposed Chiseled Copper",
+        "Letters": [
+            "E",
+            "C"
+        ]
+    },
+    {
+        "Name": "Exposed Copper",
+        "Letters": [
+            "E",
+            "C"
+        ]
+    },
+    {
+        "Name": "Exposed Copper Bulb",
+        "Letters": [
+            "E",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Exposed Copper Chest",
+        "Letters": [
+            "E",
+            "C"
+        ]
+    },
+    {
+        "Name": "Exposed Copper Golem Statue",
+        "Letters": [
+            "E",
+            "C",
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Exposed Copper Grate",
+        "Letters": [
+            "E",
+            "C",
+            "G"
+        ]
+    },
+    {
+        "Name": "Exposed Copper Lantern",
+        "Letters": [
+            "E",
+            "C",
+            "L"
+        ]
+    },
+    {
+        "Name": "Exposed Cut Copper",
+        "Letters": [
+            "E",
+            "C"
+        ]
+    },
+    {
+        "Name": "Exposed Cut Copper Slab",
+        "Letters": [
+            "E",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Exposed Cut Copper Stairs",
+        "Letters": [
+            "E",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Farmland",
+        "Letters": [
+            "F"
+        ]
+    },
+    {
+        "Name": "Fire Coral Block",
+        "Letters": [
+            "F",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Fletching Table",
+        "Letters": [
+            "F",
+            "T"
+        ]
+    },
+    {
+        "Name": "Furnace",
+        "Letters": [
+            "F"
+        ]
+    },
+    {
+        "Name": "Gilded Blackstone",
+        "Letters": [
+            "G",
+            "B"
+        ]
+    },
+    {
+        "Name": "Glass",
+        "Letters": [
+            "G"
+        ]
+    },
+    {
+        "Name": "Glowstone",
+        "Letters": [
+            "G"
+        ]
+    },
+    {
+        "Name": "Gold Ore",
+        "Letters": [
+            "G",
+            "O"
+        ]
+    },
+    {
+        "Name": "Granite",
+        "Letters": [
+            "G"
+        ]
+    },
+    {
+        "Name": "Granite Slab",
+        "Letters": [
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Granite Stairs",
+        "Letters": [
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Granite Wall",
+        "Letters": [
+            "G",
+            "W"
+        ]
+    },
+    {
+        "Name": "Grass Block",
+        "Letters": [
+            "G",
+            "B"
+        ]
+    },
+    {
+        "Name": "Gravel",
+        "Letters": [
+            "G"
+        ]
+    },
+    {
+        "Name": "Gray Bed",
+        "Letters": [
+            "G",
+            "B"
+        ]
+    },
+    {
+        "Name": "Gray Carpet",
+        "Letters": [
+            "G",
+            "C"
+        ]
+    },
+    {
+        "Name": "Gray Concrete",
+        "Letters": [
+            "G",
+            "C"
+        ]
+    },
+    {
+        "Name": "Gray Concrete Powder",
+        "Letters": [
+            "G",
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Gray Concrete Slab",
+        "Letters": [
+            "G",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Gray Concrete Stairs",
+        "Letters": [
+            "G",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Gray Glazed Terracotta",
+        "Letters": [
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Gray Shulker Box",
+        "Letters": [
+            "G",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Gray Stained Glass",
+        "Letters": [
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Gray Terracotta",
+        "Letters": [
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Gray Wool",
+        "Letters": [
+            "G",
+            "W"
+        ]
+    },
+    {
+        "Name": "Gray Wool Slab",
+        "Letters": [
+            "G",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Gray Wool Stairs",
+        "Letters": [
+            "G",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Green Bed",
+        "Letters": [
+            "G",
+            "B"
+        ]
+    },
+    {
+        "Name": "Green Carpet",
+        "Letters": [
+            "G",
+            "C"
+        ]
+    },
+    {
+        "Name": "Green Concrete",
+        "Letters": [
+            "G",
+            "C"
+        ]
+    },
+    {
+        "Name": "Green Concrete Powder",
+        "Letters": [
+            "G",
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Green Concrete Slab",
+        "Letters": [
+            "G",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Green Concrete Stairs",
+        "Letters": [
+            "G",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Green Glazed Terracotta",
+        "Letters": [
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Green Shulker Box",
+        "Letters": [
+            "G",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Green Stained Glass",
+        "Letters": [
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Green Terracotta",
+        "Letters": [
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Green Wool",
+        "Letters": [
+            "G",
+            "W"
+        ]
+    },
+    {
+        "Name": "Green Wool Slab",
+        "Letters": [
+            "G",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Green Wool Stairs",
+        "Letters": [
+            "G",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Hay Bale",
+        "Letters": [
+            "H",
+            "B"
+        ]
+    },
+    {
+        "Name": "Heavy Core",
+        "Letters": [
+            "H",
+            "C"
+        ]
+    },
+    {
+        "Name": "Honey Block",
+        "Letters": [
+            "H",
+            "B"
+        ]
+    },
+    {
+        "Name": "Honeycomb Block",
+        "Letters": [
+            "H",
+            "B"
+        ]
+    },
+    {
+        "Name": "Horn Coral Block",
+        "Letters": [
+            "H",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Ice",
+        "Letters": [
+            "I"
+        ]
+    },
+    {
+        "Name": "Icicle",
+        "Letters": [
+            "I"
+        ]
+    },
+    {
+        "Name": "Infested Chiseled Stone Bricks",
+        "Letters": [
+            "I",
+            "C",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Infested Cobblestone",
+        "Letters": [
+            "I",
+            "C"
+        ]
+    },
+    {
+        "Name": "Infested Cracked Stone Bricks",
+        "Letters": [
+            "I",
+            "C",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Infested Deepslate",
+        "Letters": [
+            "I",
+            "D"
+        ]
+    },
+    {
+        "Name": "Infested Mossy Stone Bricks",
+        "Letters": [
+            "I",
+            "M",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Infested Stone",
+        "Letters": [
+            "I",
+            "S"
+        ]
+    },
+    {
+        "Name": "Infested Stone Bricks",
+        "Letters": [
+            "I",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Iron Ore",
+        "Letters": [
+            "I",
+            "O"
+        ]
+    },
+    {
+        "Name": "Jack o'Lantern",
+        "Letters": [
+            "J",
+            "O",
+            "L"
+        ]
+    },
+    {
+        "Name": "Jukebox",
+        "Letters": [
+            "J"
+        ]
+    },
+    {
+        "Name": "Jungle Fence",
+        "Letters": [
+            "J",
+            "F"
+        ]
+    },
+    {
+        "Name": "Jungle Fence Gate",
+        "Letters": [
+            "J",
+            "F",
+            "G"
+        ]
+    },
+    {
+        "Name": "Jungle Leaves",
+        "Letters": [
+            "J",
+            "L"
+        ]
+    },
+    {
+        "Name": "Jungle Log",
+        "Letters": [
+            "J",
+            "L"
+        ]
+    },
+    {
+        "Name": "Jungle Planks",
+        "Letters": [
+            "J",
+            "P"
+        ]
+    },
+    {
+        "Name": "Jungle Shelf",
+        "Letters": [
+            "J",
+            "S"
+        ]
+    },
+    {
+        "Name": "Jungle Slab",
+        "Letters": [
+            "J",
+            "S"
+        ]
+    },
+    {
+        "Name": "Jungle Stairs",
+        "Letters": [
+            "J",
+            "S"
+        ]
+    },
+    {
+        "Name": "Jungle Wood",
+        "Letters": [
+            "J",
+            "W"
+        ]
+    },
+    {
+        "Name": "Ladder",
+        "Letters": [
+            "L"
+        ]
+    },
+    {
+        "Name": "Lantern",
+        "Letters": [
+            "L"
+        ]
+    },
+    {
+        "Name": "Lapis Lazuli Ore",
+        "Letters": [
+            "L",
+            "O"
+        ]
+    },
+    {
+        "Name": "Lectern",
+        "Letters": [
+            "L"
+        ]
+    },
+    {
+        "Name": "Light Blue Bed",
+        "Letters": [
+            "L",
+            "B"
+        ]
+    },
+    {
+        "Name": "Light Blue Carpet",
+        "Letters": [
+            "L",
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Light Blue Concrete",
+        "Letters": [
+            "L",
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Light Blue Concrete Powder",
+        "Letters": [
+            "L",
+            "B",
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Light Blue Concrete Slab",
+        "Letters": [
+            "L",
+            "B",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Light Blue Concrete Stairs",
+        "Letters": [
+            "L",
+            "B",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Light Blue Glazed Terracotta",
+        "Letters": [
+            "L",
+            "B",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Light Blue Shulker Box",
+        "Letters": [
+            "L",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Light Blue Stained Glass",
+        "Letters": [
+            "L",
+            "B",
+            "S",
+            "G"
+        ]
+    },
+    {
+        "Name": "Light Blue Terracotta",
+        "Letters": [
+            "L",
+            "B",
+            "T"
+        ]
+    },
+    {
+        "Name": "Light Blue Wool",
+        "Letters": [
+            "L",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Light Blue Wool Slab",
+        "Letters": [
+            "L",
+            "B",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Light Blue Wool Stairs",
+        "Letters": [
+            "L",
+            "B",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Light Gray Bed",
+        "Letters": [
+            "L",
+            "G",
+            "B"
+        ]
+    },
+    {
+        "Name": "Light Gray Carpet",
+        "Letters": [
+            "L",
+            "G",
+            "C"
+        ]
+    },
+    {
+        "Name": "Light Gray Concrete",
+        "Letters": [
+            "L",
+            "G",
+            "C"
+        ]
+    },
+    {
+        "Name": "Light Gray Concrete Powder",
+        "Letters": [
+            "L",
+            "G",
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Light Gray Concrete Slab",
+        "Letters": [
+            "L",
+            "G",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Light Gray Concrete Stairs",
+        "Letters": [
+            "L",
+            "G",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Light Gray Glazed Terracotta",
+        "Letters": [
+            "L",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Light Gray Shulker Box",
+        "Letters": [
+            "L",
+            "G",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Light Gray Stained Glass",
+        "Letters": [
+            "L",
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Light Gray Terracotta",
+        "Letters": [
+            "L",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Light Gray Wool",
+        "Letters": [
+            "L",
+            "G",
+            "W"
+        ]
+    },
+    {
+        "Name": "Light Gray Wool Slab",
+        "Letters": [
+            "L",
+            "G",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Light Gray Wool Stairs",
+        "Letters": [
+            "L",
+            "G",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Lily Pad",
+        "Letters": [
+            "L",
+            "P"
+        ]
+    },
+    {
+        "Name": "Lime Bed",
+        "Letters": [
+            "L",
+            "B"
+        ]
+    },
+    {
+        "Name": "Lime Carpet",
+        "Letters": [
+            "L",
+            "C"
+        ]
+    },
+    {
+        "Name": "Lime Concrete",
+        "Letters": [
+            "L",
+            "C"
+        ]
+    },
+    {
+        "Name": "Lime Concrete Powder",
+        "Letters": [
+            "L",
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Lime Concrete Slab",
+        "Letters": [
+            "L",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Lime Concrete Stairs",
+        "Letters": [
+            "L",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Lime Glazed Terracotta",
+        "Letters": [
+            "L",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Lime Shulker Box",
+        "Letters": [
+            "L",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Lime Stained Glass",
+        "Letters": [
+            "L",
+            "S",
+            "G"
+        ]
+    },
+    {
+        "Name": "Lime Terracotta",
+        "Letters": [
+            "L",
+            "T"
+        ]
+    },
+    {
+        "Name": "Lime Wool",
+        "Letters": [
+            "L",
+            "W"
+        ]
+    },
+    {
+        "Name": "Lime Wool Slab",
+        "Letters": [
+            "L",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Lime Wool Stairs",
+        "Letters": [
+            "L",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Lodestone",
+        "Letters": [
+            "L"
+        ]
+    },
+    {
+        "Name": "Loom",
+        "Letters": [
+            "L"
+        ]
+    },
+    {
+        "Name": "Magenta Bed",
+        "Letters": [
+            "M",
+            "B"
+        ]
+    },
+    {
+        "Name": "Magenta Carpet",
+        "Letters": [
+            "M",
+            "C"
+        ]
+    },
+    {
+        "Name": "Magenta Concrete",
+        "Letters": [
+            "M",
+            "C"
+        ]
+    },
+    {
+        "Name": "Magenta Concrete Powder",
+        "Letters": [
+            "M",
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Magenta Concrete Slab",
+        "Letters": [
+            "M",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Magenta Concrete Stairs",
+        "Letters": [
+            "M",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Magenta Glazed Terracotta",
+        "Letters": [
+            "M",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Magenta Shulker Box",
+        "Letters": [
+            "M",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Magenta Stained Glass",
+        "Letters": [
+            "M",
+            "S",
+            "G"
+        ]
+    },
+    {
+        "Name": "Magenta Terracotta",
+        "Letters": [
+            "M",
+            "T"
+        ]
+    },
+    {
+        "Name": "Magenta Wool",
+        "Letters": [
+            "M",
+            "W"
+        ]
+    },
+    {
+        "Name": "Magenta Wool Slab",
+        "Letters": [
+            "M",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Magenta Wool Stairs",
+        "Letters": [
+            "M",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Magma Block",
+        "Letters": [
+            "M",
+            "B"
+        ]
+    },
+    {
+        "Name": "Mangrove Fence",
+        "Letters": [
+            "M",
+            "F"
+        ]
+    },
+    {
+        "Name": "Mangrove Fence Gate",
+        "Letters": [
+            "M",
+            "F",
+            "G"
+        ]
+    },
+    {
+        "Name": "Mangrove Leaves",
+        "Letters": [
+            "M",
+            "L"
+        ]
+    },
+    {
+        "Name": "Mangrove Log",
+        "Letters": [
+            "M",
+            "L"
+        ]
+    },
+    {
+        "Name": "Mangrove Propagule",
+        "Letters": [
+            "M",
+            "P"
+        ]
+    },
+    {
+        "Name": "Mangrove Planks",
+        "Letters": [
+            "M",
+            "P"
+        ]
+    },
+    {
+        "Name": "Mangrove Shelf",
+        "Letters": [
+            "M",
+            "S"
+        ]
+    },
+    {
+        "Name": "Mangrove Slab",
+        "Letters": [
+            "M",
+            "S"
+        ]
+    },
+    {
+        "Name": "Mangrove Stairs",
+        "Letters": [
+            "M",
+            "S"
+        ]
+    },
+    {
+        "Name": "Mangrove Wood",
+        "Letters": [
+            "M",
+            "W"
+        ]
+    },
+    {
+        "Name": "Melon",
+        "Letters": [
+            "M"
+        ]
+    },
+    {
+        "Name": "Moss Block",
+        "Letters": [
+            "M",
+            "B"
+        ]
+    },
+    {
+        "Name": "Moss Carpet",
+        "Letters": [
+            "M",
+            "C"
+        ]
+    },
+    {
+        "Name": "Mossy Cobblestone",
+        "Letters": [
+            "M",
+            "C"
+        ]
+    },
+    {
+        "Name": "Mossy Cobblestone Slab",
+        "Letters": [
+            "M",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Mossy Cobblestone Stairs",
+        "Letters": [
+            "M",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Mossy Cobblestone Wall",
+        "Letters": [
+            "M",
+            "C",
+            "W"
+        ]
+    },
+    {
+        "Name": "Mossy Stone Brick Slab",
+        "Letters": [
+            "M",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Mossy Stone Brick Stairs",
+        "Letters": [
+            "M",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Mossy Stone Brick Wall",
+        "Letters": [
+            "M",
+            "S",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Mossy Stone Bricks",
+        "Letters": [
+            "M",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Mud",
+        "Letters": [
+            "M"
+        ]
+    },
+    {
+        "Name": "Mud Brick Slab",
+        "Letters": [
+            "M",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Mud Brick Stairs",
+        "Letters": [
+            "M",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Mud Brick Wall",
+        "Letters": [
+            "M",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Mud Bricks",
+        "Letters": [
+            "M",
+            "B"
+        ]
+    },
+    {
+        "Name": "Mushroom Stem",
+        "Letters": [
+            "M",
+            "S"
+        ]
+    },
+    {
+        "Name": "Mycelium",
+        "Letters": [
+            "M"
+        ]
+    },
+    {
+        "Name": "Nether Brick Fence",
+        "Letters": [
+            "N",
+            "B",
+            "F"
+        ]
+    },
+    {
+        "Name": "Nether Brick Slab",
+        "Letters": [
+            "N",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Nether Brick Stairs",
+        "Letters": [
+            "N",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Nether Brick Wall",
+        "Letters": [
+            "N",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Nether Bricks",
+        "Letters": [
+            "N",
+            "B"
+        ]
+    },
+    {
+        "Name": "Nether Gold Ore",
+        "Letters": [
+            "N",
+            "G",
+            "O"
+        ]
+    },
+    {
+        "Name": "Nether Quartz Ore",
+        "Letters": [
+            "N",
+            "Q",
+            "O"
+        ]
+    },
+    {
+        "Name": "Nether Wart Block",
+        "Letters": [
+            "N",
+            "W",
+            "B"
+        ]
+    },
+    {
+        "Name": "Netherrack",
+        "Letters": [
+            "N"
+        ]
+    },
+    {
+        "Name": "Note Block",
+        "Letters": [
+            "N",
+            "B"
+        ]
+    },
+    {
+        "Name": "Oak Fence",
+        "Letters": [
+            "O",
+            "F"
+        ]
+    },
+    {
+        "Name": "Oak Fence Gate",
+        "Letters": [
+            "O",
+            "F",
+            "G"
+        ]
+    },
+    {
+        "Name": "Oak Leaves",
+        "Letters": [
+            "O",
+            "L"
+        ]
+    },
+    {
+        "Name": "Oak Log",
+        "Letters": [
+            "O",
+            "L"
+        ]
+    },
+    {
+        "Name": "Oak Planks",
+        "Letters": [
+            "O",
+            "P"
+        ]
+    },
+    {
+        "Name": "Oak Shelf",
+        "Letters": [
+            "O",
+            "S"
+        ]
+    },
+    {
+        "Name": "Oak Slab",
+        "Letters": [
+            "O",
+            "S"
+        ]
+    },
+    {
+        "Name": "Oak Stairs",
+        "Letters": [
+            "O",
+            "S"
+        ]
+    },
+    {
+        "Name": "Oak Wood",
+        "Letters": [
+            "O",
+            "W"
+        ]
+    },
+    {
+        "Name": "Observer",
+        "Letters": [
+            "O"
+        ]
+    },
+    {
+        "Name": "Obsidian",
+        "Letters": [
+            "O"
+        ]
+    },
+    {
+        "Name": "Ochre Froglight",
+        "Letters": [
+            "O",
+            "F"
+        ]
+    },
+    {
+        "Name": "Orange Bed",
+        "Letters": [
+            "O",
+            "B"
+        ]
+    },
+    {
+        "Name": "Orange Carpet",
+        "Letters": [
+            "O",
+            "C"
+        ]
+    },
+    {
+        "Name": "Orange Concrete",
+        "Letters": [
+            "O",
+            "C"
+        ]
+    },
+    {
+        "Name": "Orange Concrete Powder",
+        "Letters": [
+            "O",
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Orange Concrete Slab",
+        "Letters": [
+            "O",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Orange Concrete Stairs",
+        "Letters": [
+            "O",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Orange Glazed Terracotta",
+        "Letters": [
+            "O",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Orange Poplar Leaves",
+        "Letters": [
+            "O",
+            "P",
+            "L"
+        ]
+    },
+    {
+        "Name": "Orange Shulker Box",
+        "Letters": [
+            "O",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Orange Stained Glass",
+        "Letters": [
+            "O",
+            "S",
+            "G"
+        ]
+    },
+    {
+        "Name": "Orange Terracotta",
+        "Letters": [
+            "O",
+            "T"
+        ]
+    },
+    {
+        "Name": "Orange Wool",
+        "Letters": [
+            "O",
+            "W"
+        ]
+    },
+    {
+        "Name": "Orange Wool Slab",
+        "Letters": [
+            "O",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Orange Wool Stairs",
+        "Letters": [
+            "O",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Oxidized Chiseled Copper",
+        "Letters": [
+            "O",
+            "C"
+        ]
+    },
+    {
+        "Name": "Oxidized Copper",
+        "Letters": [
+            "O",
+            "C"
+        ]
+    },
+    {
+        "Name": "Oxidized Copper Bulb",
+        "Letters": [
+            "O",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Oxidized Copper Chest",
+        "Letters": [
+            "O",
+            "C"
+        ]
+    },
+    {
+        "Name": "Oxidized Copper Golem Statue",
+        "Letters": [
+            "O",
+            "C",
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Oxidized Copper Grate",
+        "Letters": [
+            "O",
+            "C",
+            "G"
+        ]
+    },
+    {
+        "Name": "Oxidized Copper Lantern",
+        "Letters": [
+            "O",
+            "C",
+            "L"
+        ]
+    },
+    {
+        "Name": "Oxidized Cut Copper",
+        "Letters": [
+            "O",
+            "C"
+        ]
+    },
+    {
+        "Name": "Oxidized Cut Copper Slab",
+        "Letters": [
+            "O",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Oxidized Cut Copper Stairs",
+        "Letters": [
+            "O",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Packed Ice",
+        "Letters": [
+            "P",
+            "I"
+        ]
+    },
+    {
+        "Name": "Packed Ice Brick Slab",
+        "Letters": [
+            "P",
+            "I",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Packed Ice Brick Stairs",
+        "Letters": [
+            "P",
+            "I",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Packed Ice Brick Wall",
+        "Letters": [
+            "P",
+            "I",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Packed Ice Bricks",
+        "Letters": [
+            "P",
+            "I",
+            "B"
+        ]
+    },
+    {
+        "Name": "Packed Mud",
+        "Letters": [
+            "P",
+            "M"
+        ]
+    },
+    {
+        "Name": "Pale Moss Block",
+        "Letters": [
+            "P",
+            "M",
+            "B"
+        ]
+    },
+    {
+        "Name": "Pale Moss Carpet",
+        "Letters": [
+            "P",
+            "M",
+            "C"
+        ]
+    },
+    {
+        "Name": "Pale Oak Fence",
+        "Letters": [
+            "P",
+            "O",
+            "F"
+        ]
+    },
+    {
+        "Name": "Pale Oak Fence Gate",
+        "Letters": [
+            "P",
+            "O",
+            "F",
+            "G"
+        ]
+    },
+    {
+        "Name": "Pale Oak Leaves",
+        "Letters": [
+            "P",
+            "O",
+            "L"
+        ]
+    },
+    {
+        "Name": "Pale Oak Planks",
+        "Letters": [
+            "P",
+            "O"
+        ]
+    },
+    {
+        "Name": "Pale Oak Log",
+        "Letters": [
+            "P",
+            "O",
+            "L"
+        ]
+    },
+    {
+        "Name": "Pale Oak Shelf",
+        "Letters": [
+            "P",
+            "O",
+            "S"
+        ]
+    },
+    {
+        "Name": "Pale Oak Slab",
+        "Letters": [
+            "P",
+            "O",
+            "S"
+        ]
+    },
+    {
+        "Name": "Pale Oak Stairs",
+        "Letters": [
+            "P",
+            "O",
+            "S"
+        ]
+    },
+    {
+        "Name": "Pale Oak Wood",
+        "Letters": [
+            "P",
+            "O",
+            "W"
+        ]
+    },
+    {
+        "Name": "Pearlescent Froglight",
+        "Letters": [
+            "P",
+            "F"
+        ]
+    },
+    {
+        "Name": "Piglin Head",
+        "Letters": [
+            "P",
+            "H"
+        ]
+    },
+    {
+        "Name": "Pink Bed",
+        "Letters": [
+            "P",
+            "B"
+        ]
+    },
+    {
+        "Name": "Pink Carpet",
+        "Letters": [
+            "P",
+            "C"
+        ]
+    },
+    {
+        "Name": "Pink Concrete",
+        "Letters": [
+            "P",
+            "C"
+        ]
+    },
+    {
+        "Name": "Pink Concrete Powder",
+        "Letters": [
+            "P",
+            "C"
+        ]
+    },
+    {
+        "Name": "Pink Concrete Slab",
+        "Letters": [
+            "P",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Pink Concrete Stairs",
+        "Letters": [
+            "P",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Pink Glazed Terracotta",
+        "Letters": [
+            "P",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Pink Shulker Box",
+        "Letters": [
+            "P",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Pink Stained Glass",
+        "Letters": [
+            "P",
+            "S",
+            "G"
+        ]
+    },
+    {
+        "Name": "Pink Terracotta",
+        "Letters": [
+            "P",
+            "T"
+        ]
+    },
+    {
+        "Name": "Pink Wool",
+        "Letters": [
+            "P",
+            "W"
+        ]
+    },
+    {
+        "Name": "Pink Wool Slab",
+        "Letters": [
+            "P",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Pink Wool Stairs",
+        "Letters": [
+            "P",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Piston",
+        "Letters": [
+            "P"
+        ]
+    },
+    {
+        "Name": "Podzol",
+        "Letters": [
+            "P"
+        ]
+    },
+    {
+        "Name": "Pointed Dripstone",
+        "Letters": [
+            "P",
+            "D"
+        ]
+    },
+    {
+        "Name": "Polished Andesite",
+        "Letters": [
+            "P",
+            "A"
+        ]
+    },
+    {
+        "Name": "Polished Andesite Slab",
+        "Letters": [
+            "P",
+            "A",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Andesite Stairs",
+        "Letters": [
+            "P",
+            "A",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Basalt",
+        "Letters": [
+            "P",
+            "B"
+        ]
+    },
+    {
+        "Name": "Polished Blackstone",
+        "Letters": [
+            "P",
+            "B"
+        ]
+    },
+    {
+        "Name": "Polished Blackstone Brick Slab",
+        "Letters": [
+            "P",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Blackstone Brick Stairs",
+        "Letters": [
+            "P",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Blackstone Brick Wall",
+        "Letters": [
+            "P",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Polished Blackstone Bricks",
+        "Letters": [
+            "P",
+            "B"
+        ]
+    },
+    {
+        "Name": "Polished Blackstone Slab",
+        "Letters": [
+            "P",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Blackstone Stairs",
+        "Letters": [
+            "P",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Blackstone Wall",
+        "Letters": [
+            "P",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Polished Calcite",
+        "Letters": [
+            "P",
+            "C"
+        ]
+    },
+    {
+        "Name": "Polished Calcite Brick Slab",
+        "Letters": [
+            "P",
+            "C",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Calcite Brick Stairs",
+        "Letters": [
+            "P",
+            "C",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Calcite Brick Wall",
+        "Letters": [
+            "P",
+            "C",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Polished Calcite Bricks",
+        "Letters": [
+            "P",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Polished Calcite Slab",
+        "Letters": [
+            "P",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Calcite Stairs",
+        "Letters": [
+            "P",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Calcite Wall",
+        "Letters": [
+            "P",
+            "C",
+            "W"
+        ]
+    },
+    {
+        "Name": "Polished Cinnabar",
+        "Letters": [
+            "P",
+            "C"
+        ]
+    },
+    {
+        "Name": "Polished Cinnabar Slab",
+        "Letters": [
+            "P",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Cinnabar Stairs",
+        "Letters": [
+            "P",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Cinnabar Wall",
+        "Letters": [
+            "P",
+            "C",
+            "W"
+        ]
+    },
+    {
+        "Name": "Polished Deepslate",
+        "Letters": [
+            "P",
+            "D"
+        ]
+    },
+    {
+        "Name": "Polished Deepslate Slab",
+        "Letters": [
+            "P",
+            "D",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Deepslate Stairs",
+        "Letters": [
+            "P",
+            "D",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Deepslate Wall",
+        "Letters": [
+            "P",
+            "D",
+            "W"
+        ]
+    },
+    {
+        "Name": "Polished Diorite",
+        "Letters": [
+            "P",
+            "D"
+        ]
+    },
+    {
+        "Name": "Polished Diorite Slab",
+        "Letters": [
+            "P",
+            "D",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Diorite Stairs",
+        "Letters": [
+            "P",
+            "D",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Granite",
+        "Letters": [
+            "P",
+            "G"
+        ]
+    },
+    {
+        "Name": "Polished Granite Slab",
+        "Letters": [
+            "P",
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Granite Stairs",
+        "Letters": [
+            "P",
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Sulfur",
+        "Letters": [
+            "P",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Sulfur Slab",
+        "Letters": [
+            "P",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Sulfur Stairs",
+        "Letters": [
+            "P",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Sulfur Wall",
+        "Letters": [
+            "P",
+            "S",
+            "W"
+        ]
+    },
+    {
+        "Name": "Polished Tuff",
+        "Letters": [
+            "P",
+            "T"
+        ]
+    },
+    {
+        "Name": "Polished Tuff Slab",
+        "Letters": [
+            "P",
+            "T",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Tuff Stairs",
+        "Letters": [
+            "P",
+            "T",
+            "S"
+        ]
+    },
+    {
+        "Name": "Polished Tuff Wall",
+        "Letters": [
+            "P",
+            "T",
+            "W"
+        ]
+    },
+    {
+        "Name": "Poplar Fence",
+        "Letters": [
+            "P",
+            "F"
+        ]
+    },
+    {
+        "Name": "Poplar Fence Gate",
+        "Letters": [
+            "P",
+            "F",
+            "G"
+        ]
+    },
+    {
+        "Name": "Poplar Log",
+        "Letters": [
+            "P",
+            "L"
+        ]
+    },
+    {
+        "Name": "Poplar Planks",
+        "Letters": [
+            "P"
+        ]
+    },
+    {
+        "Name": "Poplar Shelf",
+        "Letters": [
+            "P",
+            "S"
+        ]
+    },
+    {
+        "Name": "Poplar Slab",
+        "Letters": [
+            "P",
+            "S"
+        ]
+    },
+    {
+        "Name": "Poplar Stairs",
+        "Letters": [
+            "P",
+            "S"
+        ]
+    },
+    {
+        "Name": "Poplar Wood",
+        "Letters": [
+            "P",
+            "W"
+        ]
+    },
+    {
+        "Name": "Potent Sulfur",
+        "Letters": [
+            "P",
+            "S"
+        ]
+    },
+    {
+        "Name": "Prismarine",
+        "Letters": [
+            "P"
+        ]
+    },
+    {
+        "Name": "Prismarine Brick Slab",
+        "Letters": [
+            "P",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Prismarine Brick Stairs",
+        "Letters": [
+            "P",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Prismarine Bricks",
+        "Letters": [
+            "P",
+            "B"
+        ]
+    },
+    {
+        "Name": "Prismarine Slab",
+        "Letters": [
+            "P",
+            "S"
+        ]
+    },
+    {
+        "Name": "Prismarine Stairs",
+        "Letters": [
+            "P",
+            "S"
+        ]
+    },
+    {
+        "Name": "Prismarine Wall",
+        "Letters": [
+            "P",
+            "W"
+        ]
+    },
+    {
+        "Name": "Pumpkin",
+        "Letters": [
+            "P"
+        ]
+    },
+    {
+        "Name": "Purple Bed",
+        "Letters": [
+            "P",
+            "B"
+        ]
+    },
+    {
+        "Name": "Purple Carpet",
+        "Letters": [
+            "P",
+            "C"
+        ]
+    },
+    {
+        "Name": "Purple Concrete",
+        "Letters": [
+            "P",
+            "C"
+        ]
+    },
+    {
+        "Name": "Purple Concrete Powder",
+        "Letters": [
+            "P",
+            "C"
+        ]
+    },
+    {
+        "Name": "Purple Concrete Slab",
+        "Letters": [
+            "P",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Purple Concrete Stairs",
+        "Letters": [
+            "P",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Purple Glazed Terracotta",
+        "Letters": [
+            "P",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Purple Shulker Box",
+        "Letters": [
+            "P",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Purple Stained Glass",
+        "Letters": [
+            "P",
+            "S",
+            "G"
+        ]
+    },
+    {
+        "Name": "Purple Terracotta",
+        "Letters": [
+            "P",
+            "T"
+        ]
+    },
+    {
+        "Name": "Purple Wool",
+        "Letters": [
+            "P",
+            "W"
+        ]
+    },
+    {
+        "Name": "Purple Wool Slab",
+        "Letters": [
+            "P",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Purple Wool Stairs",
+        "Letters": [
+            "P",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Purpur Block",
+        "Letters": [
+            "P",
+            "B"
+        ]
+    },
+    {
+        "Name": "Purpur Pillar",
+        "Letters": [
+            "P"
+        ]
+    },
+    {
+        "Name": "Purpur Slab",
+        "Letters": [
+            "P",
+            "S"
+        ]
+    },
+    {
+        "Name": "Purpur Stairs",
+        "Letters": [
+            "P",
+            "S"
+        ]
+    },
+    {
+        "Name": "Quartz Bricks",
+        "Letters": [
+            "Q",
+            "B"
+        ]
+    },
+    {
+        "Name": "Quartz Pillar",
+        "Letters": [
+            "Q",
+            "P"
+        ]
+    },
+    {
+        "Name": "Quartz Slab",
+        "Letters": [
+            "Q",
+            "S"
+        ]
+    },
+    {
+        "Name": "Quartz Stairs",
+        "Letters": [
+            "Q",
+            "S"
+        ]
+    },
+    {
+        "Name": "Red Bed",
+        "Letters": [
+            "R",
+            "B"
+        ]
+    },
+    {
+        "Name": "Red Carpet",
+        "Letters": [
+            "R",
+            "C"
+        ]
+    },
+    {
+        "Name": "Red Concrete",
+        "Letters": [
+            "R",
+            "C"
+        ]
+    },
+    {
+        "Name": "Red Concrete Powder",
+        "Letters": [
+            "R",
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Red Concrete Slab",
+        "Letters": [
+            "R",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Red Concrete Stairs",
+        "Letters": [
+            "R",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Red Glazed Terracotta",
+        "Letters": [
+            "R",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Red Mushroom Block",
+        "Letters": [
+            "R",
+            "M",
+            "B"
+        ]
+    },
+    {
+        "Name": "Red Nether Brick Slab",
+        "Letters": [
+            "R",
+            "N",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Red Nether Brick Stairs",
+        "Letters": [
+            "R",
+            "N",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Red Nether Brick Wall",
+        "Letters": [
+            "R",
+            "N",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Red Nether Bricks",
+        "Letters": [
+            "R",
+            "N",
+            "B"
+        ]
+    },
+    {
+        "Name": "Red Poplar Leaves",
+        "Letters": [
+            "R",
+            "P",
+            "L"
+        ]
+    },
+    {
+        "Name": "Red Sand",
+        "Letters": [
+            "R",
+            "S"
+        ]
+    },
+    {
+        "Name": "Red Sandstone",
+        "Letters": [
+            "R",
+            "S"
+        ]
+    },
+    {
+        "Name": "Red Sandstone Slab",
+        "Letters": [
+            "R",
+            "S"
+        ]
+    },
+    {
+        "Name": "Red Sandstone Stairs",
+        "Letters": [
+            "R",
+            "S"
+        ]
+    },
+    {
+        "Name": "Red Sandstone Wall",
+        "Letters": [
+            "R",
+            "S",
+            "W"
+        ]
+    },
+    {
+        "Name": "Red Shulker Box",
+        "Letters": [
+            "R",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Red Stained Glass",
+        "Letters": [
+            "R",
+            "S",
+            "G"
+        ]
+    },
+    {
+        "Name": "Red Terracotta",
+        "Letters": [
+            "R",
+            "T"
+        ]
+    },
+    {
+        "Name": "Red Wool",
+        "Letters": [
+            "R",
+            "W"
+        ]
+    },
+    {
+        "Name": "Red Wool Slab",
+        "Letters": [
+            "R",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Red Wool Stairs",
+        "Letters": [
+            "R",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Redstone Lamp",
+        "Letters": [
+            "R",
+            "L"
+        ]
+    },
+    {
+        "Name": "Redstone Ore",
+        "Letters": [
+            "R",
+            "O"
+        ]
+    },
+    {
+        "Name": "Respawn Anchor",
+        "Letters": [
+            "R",
+            "A"
+        ]
+    },
+    {
+        "Name": "Resin Brick Slab",
+        "Letters": [
+            "R",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Resin Brick Stairs",
+        "Letters": [
+            "R",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Resin Brick Wall",
+        "Letters": [
+            "R",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Resin Bricks",
+        "Letters": [
+            "R",
+            "B"
+        ]
+    },
+    {
+        "Name": "Rooted Dirt",
+        "Letters": [
+            "R",
+            "D"
+        ]
+    },
+    {
+        "Name": "Sand",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Sandstone",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Sandstone Slab",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Sandstone Stairs",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Sandstone Wall",
+        "Letters": [
+            "S",
+            "W"
+        ]
+    },
+    {
+        "Name": "Scaffolding",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Sculk",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Sculk Catalyst",
+        "Letters": [
+            "S",
+            "C"
+        ]
+    },
+    {
+        "Name": "Sculk Sensor",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Sculk Shrieker",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Sea Lantern",
+        "Letters": [
+            "S",
+            "L"
+        ]
+    },
+    {
+        "Name": "Shroomlight",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Shulker Box",
+        "Letters": [
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Skeleton Skull",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Slime Block",
+        "Letters": [
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Small Dripleaf",
+        "Letters": [
+            "S",
+            "D"
+        ]
+    },
+    {
+        "Name": "Smithing Table",
+        "Letters": [
+            "S",
+            "T"
+        ]
+    },
+    {
+        "Name": "Smoker",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Smooth Basalt",
+        "Letters": [
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Smooth Quartz Block",
+        "Letters": [
+            "S",
+            "Q",
+            "B"
+        ]
+    },
+    {
+        "Name": "Smooth Quartz Slab",
+        "Letters": [
+            "S",
+            "Q"
+        ]
+    },
+    {
+        "Name": "Smooth Quartz Stairs",
+        "Letters": [
+            "S",
+            "Q"
+        ]
+    },
+    {
+        "Name": "Smooth Red Sandstone",
+        "Letters": [
+            "S",
+            "R"
+        ]
+    },
+    {
+        "Name": "Smooth Red Sandstone Slab",
+        "Letters": [
+            "S",
+            "R"
+        ]
+    },
+    {
+        "Name": "Smooth Red Sandstone Stairs",
+        "Letters": [
+            "S",
+            "R"
+        ]
+    },
+    {
+        "Name": "Smooth Sandstone",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Smooth Sandstone Slab",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Smooth Sandstone Stairs",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Smooth Stone",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Smooth Stone Slab",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Sniffer Egg",
+        "Letters": [
+            "S",
+            "E"
+        ]
+    },
+    {
+        "Name": "Snow",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Snow Block",
+        "Letters": [
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Snow Brick Slab",
+        "Letters": [
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Snow Brick Stairs",
+        "Letters": [
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Snow Brick Wall",
+        "Letters": [
+            "S",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Snow Bricks",
+        "Letters": [
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Soul Campfire",
+        "Letters": [
+            "S",
+            "C"
+        ]
+    },
+    {
+        "Name": "Soul Lantern",
+        "Letters": [
+            "S",
+            "L"
+        ]
+    },
+    {
+        "Name": "Soul Sand",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Soul Soil",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Sponge",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Spruce Fence",
+        "Letters": [
+            "S",
+            "F"
+        ]
+    },
+    {
+        "Name": "Spruce Fence Gate",
+        "Letters": [
+            "S",
+            "F",
+            "G"
+        ]
+    },
+    {
+        "Name": "Spruce Leaves",
+        "Letters": [
+            "S",
+            "L"
+        ]
+    },
+    {
+        "Name": "Spruce Log",
+        "Letters": [
+            "S",
+            "L"
+        ]
+    },
+    {
+        "Name": "Spruce Planks",
+        "Letters": [
+            "S",
+            "P"
+        ]
+    },
+    {
+        "Name": "Spruce Shelf",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Spruce Slab",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Spruce Stairs",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Spruce Wood",
+        "Letters": [
+            "S",
+            "W"
+        ]
+    },
+    {
+        "Name": "Sticky Piston",
+        "Letters": [
+            "S",
+            "P"
+        ]
+    },
+    {
+        "Name": "Stone",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Stone Brick Slab",
+        "Letters": [
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Stone Brick Stairs",
+        "Letters": [
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Stone Brick Wall",
+        "Letters": [
+            "S",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Stone Bricks",
+        "Letters": [
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Stone Slab",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Stone Stairs",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Stonecutter",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Straw Bed",
+        "Letters": [
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Stripped Acacia Log",
+        "Letters": [
+            "S",
+            "A",
+            "L"
+        ]
+    },
+    {
+        "Name": "Stripped Acacia Wood",
+        "Letters": [
+            "S",
+            "A",
+            "W"
+        ]
+    },
+    {
+        "Name": "Stripped Birch Log",
+        "Letters": [
+            "S",
+            "B",
+            "L"
+        ]
+    },
+    {
+        "Name": "Stripped Birch Wood",
+        "Letters": [
+            "S",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Stripped Cherry Log",
+        "Letters": [
+            "S",
+            "C",
+            "L"
+        ]
+    },
+    {
+        "Name": "Stripped Cherry Wood",
+        "Letters": [
+            "S",
+            "C",
+            "W"
+        ]
+    },
+    {
+        "Name": "Stripped Crimson Hyphae",
+        "Letters": [
+            "S",
+            "C",
+            "H"
+        ]
+    },
+    {
+        "Name": "Stripped Dark Oak Log",
+        "Letters": [
+            "S",
+            "D",
+            "O",
+            "L"
+        ]
+    },
+    {
+        "Name": "Stripped Dark Oak Wood",
+        "Letters": [
+            "S",
+            "D",
+            "O",
+            "W"
+        ]
+    },
+    {
+        "Name": "Stripped Jungle Log",
+        "Letters": [
+            "S",
+            "J",
+            "L"
+        ]
+    },
+    {
+        "Name": "Stripped Jungle Wood",
+        "Letters": [
+            "S",
+            "J",
+            "W"
+        ]
+    },
+    {
+        "Name": "Stripped Mangrove Log",
+        "Letters": [
+            "S",
+            "M",
+            "L"
+        ]
+    },
+    {
+        "Name": "Stripped Mangrove Wood",
+        "Letters": [
+            "S",
+            "M",
+            "W"
+        ]
+    },
+    {
+        "Name": "Stripped Oak Log",
+        "Letters": [
+            "S",
+            "O",
+            "L"
+        ]
+    },
+    {
+        "Name": "Stripped Oak Wood",
+        "Letters": [
+            "S",
+            "O",
+            "W"
+        ]
+    },
+    {
+        "Name": "Stripped Pale Oak Log",
+        "Letters": [
+            "S",
+            "P",
+            "O",
+            "L"
+        ]
+    },
+    {
+        "Name": "Stripped Pale Oak Wood",
+        "Letters": [
+            "S",
+            "P",
+            "O",
+            "W"
+        ]
+    },
+    {
+        "Name": "Stripped Poplar Log",
+        "Letters": [
+            "S",
+            "P",
+            "L"
+        ]
+    },
+    {
+        "Name": "Stripped Poplar Wood",
+        "Letters": [
+            "S",
+            "P",
+            "W"
+        ]
+    },
+    {
+        "Name": "Stripped Spruce Log",
+        "Letters": [
+            "S",
+            "L"
+        ]
+    },
+    {
+        "Name": "Stripped Spruce Wood",
+        "Letters": [
+            "S",
+            "W"
+        ]
+    },
+    {
+        "Name": "Stripped Warped Hyphae",
+        "Letters": [
+            "S",
+            "W",
+            "H"
+        ]
+    },
+    {
+        "Name": "Sulfur",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Sulfur Brick Slab",
+        "Letters": [
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Sulfur Brick Stairs",
+        "Letters": [
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Sulfur Brick Wall",
+        "Letters": [
+            "S",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Sulfur Bricks",
+        "Letters": [
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Sulfur Slab",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Sulfur Spike",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Sulfur Stairs",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Sulfur Wall",
+        "Letters": [
+            "S",
+            "W"
+        ]
+    },
+    {
+        "Name": "Suspicious Gravel",
+        "Letters": [
+            "S",
+            "G"
+        ]
+    },
+    {
+        "Name": "Suspicious Sand",
+        "Letters": [
+            "S"
+        ]
+    },
+    {
+        "Name": "Target",
+        "Letters": [
+            "T"
+        ]
+    },
+    {
+        "Name": "Terracotta",
+        "Letters": [
+            "T"
+        ]
+    },
+    {
+        "Name": "Tinted Glass",
+        "Letters": [
+            "T",
+            "G"
+        ]
+    },
+    {
+        "Name": "TNT",
+        "Letters": [
+            "T"
+        ]
+    },
+    {
+        "Name": "Trapped Chest",
+        "Letters": [
+            "T",
+            "C"
+        ]
+    },
+    {
+        "Name": "Tube Coral Block",
+        "Letters": [
+            "T",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Tuff",
+        "Letters": [
+            "T"
+        ]
+    },
+    {
+        "Name": "Tuff Brick Slab",
+        "Letters": [
+            "T",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Tuff Brick Stairs",
+        "Letters": [
+            "T",
+            "B",
+            "S"
+        ]
+    },
+    {
+        "Name": "Tuff Brick Wall",
+        "Letters": [
+            "T",
+            "B",
+            "W"
+        ]
+    },
+    {
+        "Name": "Tuff Bricks",
+        "Letters": [
+            "T",
+            "B"
+        ]
+    },
+    {
+        "Name": "Tuff Slab",
+        "Letters": [
+            "T",
+            "S"
+        ]
+    },
+    {
+        "Name": "Tuff Stairs",
+        "Letters": [
+            "T",
+            "S"
+        ]
+    },
+    {
+        "Name": "Tuff Wall",
+        "Letters": [
+            "T",
+            "W"
+        ]
+    },
+    {
+        "Name": "Turtle Egg",
+        "Letters": [
+            "T",
+            "E"
+        ]
+    },
+    {
+        "Name": "Twisting Vines",
+        "Letters": [
+            "T",
+            "V"
+        ]
+    },
+    {
+        "Name": "Verdant Froglight",
+        "Letters": [
+            "V",
+            "F"
+        ]
+    },
+    {
+        "Name": "Vines",
+        "Letters": [
+            "V"
+        ]
+    },
+    {
+        "Name": "Warped Fence",
+        "Letters": [
+            "W",
+            "F"
+        ]
+    },
+    {
+        "Name": "Warped Fence Gate",
+        "Letters": [
+            "W",
+            "F",
+            "G"
+        ]
+    },
+    {
+        "Name": "Warped Hyphae",
+        "Letters": [
+            "W",
+            "H"
+        ]
+    },
+    {
+        "Name": "Warped Nylium",
+        "Letters": [
+            "W",
+            "N"
+        ]
+    },
+    {
+        "Name": "Warped Planks",
+        "Letters": [
+            "W",
+            "P"
+        ]
+    },
+    {
+        "Name": "Warped Shelf",
+        "Letters": [
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Warped Slab",
+        "Letters": [
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Warped Stairs",
+        "Letters": [
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Warped Wart Block",
+        "Letters": [
+            "W",
+            "B"
+        ]
+    },
+    {
+        "Name": "Waxed Block of Copper",
+        "Letters": [
+            "W",
+            "B",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Chiseled Copper",
+        "Letters": [
+            "W",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Copper Bulb",
+        "Letters": [
+            "W",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Waxed Copper Chest",
+        "Letters": [
+            "W",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Copper Golem Statue",
+        "Letters": [
+            "W",
+            "C",
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Waxed Copper Grate",
+        "Letters": [
+            "W",
+            "C",
+            "G"
+        ]
+    },
+    {
+        "Name": "Waxed Copper Lantern",
+        "Letters": [
+            "W",
+            "C",
+            "L"
+        ]
+    },
+    {
+        "Name": "Waxed Cut Copper",
+        "Letters": [
+            "W",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Cut Copper Slab",
+        "Letters": [
+            "W",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Waxed Cut Copper Stairs",
+        "Letters": [
+            "W",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Waxed Exposed Chiseled Copper",
+        "Letters": [
+            "W",
+            "E",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Exposed Copper",
+        "Letters": [
+            "W",
+            "E",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Exposed Copper Bulb",
+        "Letters": [
+            "W",
+            "E",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Waxed Exposed Copper Chest",
+        "Letters": [
+            "W",
+            "E",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Exposed Copper Golem Statue",
+        "Letters": [
+            "W",
+            "E",
+            "C",
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Waxed Exposed Copper Grate",
+        "Letters": [
+            "W",
+            "E",
+            "C",
+            "G"
+        ]
+    },
+    {
+        "Name": "Waxed Exposed Copper Lantern",
+        "Letters": [
+            "W",
+            "E",
+            "C",
+            "L"
+        ]
+    },
+    {
+        "Name": "Waxed Exposed Cut Copper",
+        "Letters": [
+            "W",
+            "E",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Exposed Cut Copper Slab",
+        "Letters": [
+            "W",
+            "E",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Waxed Exposed Cut Copper Stairs",
+        "Letters": [
+            "W",
+            "E",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Waxed Oxidized Chiseled Copper",
+        "Letters": [
+            "W",
+            "O",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Oxidized Copper",
+        "Letters": [
+            "W",
+            "O",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Oxidized Copper Bulb",
+        "Letters": [
+            "W",
+            "O",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Waxed Oxidized Copper Chest",
+        "Letters": [
+            "W",
+            "O",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Oxidized Copper Golem Statue",
+        "Letters": [
+            "W",
+            "O",
+            "C",
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Waxed Oxidized Copper Grate",
+        "Letters": [
+            "W",
+            "O",
+            "C",
+            "G"
+        ]
+    },
+    {
+        "Name": "Waxed Oxidized Copper Lantern",
+        "Letters": [
+            "W",
+            "O",
+            "C",
+            "L"
+        ]
+    },
+    {
+        "Name": "Waxed Oxidized Cut Copper",
+        "Letters": [
+            "W",
+            "O",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Oxidized Cut Copper Slab",
+        "Letters": [
+            "W",
+            "O",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Waxed Oxidized Cut Copper Stairs",
+        "Letters": [
+            "W",
+            "O",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Waxed Weathered Chiseled Copper",
+        "Letters": [
+            "W",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Weathered Copper",
+        "Letters": [
+            "W",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Weathered Copper Bulb",
+        "Letters": [
+            "W",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Waxed Weathered Copper Chest",
+        "Letters": [
+            "W",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Weathered Copper Golem Statue",
+        "Letters": [
+            "W",
+            "C",
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Waxed Weathered Copper Grate",
+        "Letters": [
+            "W",
+            "C",
+            "G"
+        ]
+    },
+    {
+        "Name": "Waxed Weathered Copper Lantern",
+        "Letters": [
+            "W",
+            "C",
+            "L"
+        ]
+    },
+    {
+        "Name": "Waxed Weathered Cut Copper",
+        "Letters": [
+            "W",
+            "C"
+        ]
+    },
+    {
+        "Name": "Waxed Weathered Cut Copper Slab",
+        "Letters": [
+            "W",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Waxed Weathered Cut Copper Stairs",
+        "Letters": [
+            "W",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Weathered Chiseled Copper",
+        "Letters": [
+            "W",
+            "C"
+        ]
+    },
+    {
+        "Name": "Weathered Copper",
+        "Letters": [
+            "W",
+            "C"
+        ]
+    },
+    {
+        "Name": "Weathered Copper Bulb",
+        "Letters": [
+            "W",
+            "C",
+            "B"
+        ]
+    },
+    {
+        "Name": "Weathered Copper Chest",
+        "Letters": [
+            "W",
+            "C"
+        ]
+    },
+    {
+        "Name": "Weathered Copper Golem Statue",
+        "Letters": [
+            "W",
+            "C",
+            "G",
+            "S"
+        ]
+    },
+    {
+        "Name": "Weathered Copper Grate",
+        "Letters": [
+            "W",
+            "C",
+            "G"
+        ]
+    },
+    {
+        "Name": "Weathered Copper Lantern",
+        "Letters": [
+            "W",
+            "C",
+            "L"
+        ]
+    },
+    {
+        "Name": "Weathered Cut Copper",
+        "Letters": [
+            "W",
+            "C"
+        ]
+    },
+    {
+        "Name": "Weathered Cut Copper Slab",
+        "Letters": [
+            "W",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Weathered Cut Copper Stairs",
+        "Letters": [
+            "W",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Weeping Vines",
+        "Letters": [
+            "W",
+            "V"
+        ]
+    },
+    {
+        "Name": "Wet Sponge",
+        "Letters": [
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "White Bed",
+        "Letters": [
+            "W",
+            "B"
+        ]
+    },
+    {
+        "Name": "White Carpet",
+        "Letters": [
+            "W",
+            "C"
+        ]
+    },
+    {
+        "Name": "White Concrete",
+        "Letters": [
+            "W",
+            "C"
+        ]
+    },
+    {
+        "Name": "White Concrete Powder",
+        "Letters": [
+            "W",
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "White Concrete Slab",
+        "Letters": [
+            "W",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "White Concrete Stairs",
+        "Letters": [
+            "W",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "White Glazed Terracotta",
+        "Letters": [
+            "W",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "White Shulker Box",
+        "Letters": [
+            "W",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "White Stained Glass",
+        "Letters": [
+            "W",
+            "S",
+            "G"
+        ]
+    },
+    {
+        "Name": "White Terracotta",
+        "Letters": [
+            "W",
+            "T"
+        ]
+    },
+    {
+        "Name": "White Wool",
+        "Letters": [
+            "W"
+        ]
+    },
+    {
+        "Name": "White Wool Slab",
+        "Letters": [
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "White Wool Stairs",
+        "Letters": [
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Wither Skeleton Skull",
+        "Letters": [
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Yellow Bed",
+        "Letters": [
+            "Y",
+            "B"
+        ]
+    },
+    {
+        "Name": "Yellow Carpet",
+        "Letters": [
+            "Y",
+            "C"
+        ]
+    },
+    {
+        "Name": "Yellow Concrete",
+        "Letters": [
+            "Y",
+            "C"
+        ]
+    },
+    {
+        "Name": "Yellow Concrete Powder",
+        "Letters": [
+            "Y",
+            "C",
+            "P"
+        ]
+    },
+    {
+        "Name": "Yellow Concrete Slab",
+        "Letters": [
+            "Y",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Yellow Concrete Stairs",
+        "Letters": [
+            "Y",
+            "C",
+            "S"
+        ]
+    },
+    {
+        "Name": "Yellow Glazed Terracotta",
+        "Letters": [
+            "Y",
+            "G",
+            "T"
+        ]
+    },
+    {
+        "Name": "Yellow Poplar Leaves",
+        "Letters": [
+            "Y",
+            "P",
+            "L"
+        ]
+    },
+    {
+        "Name": "Yellow Shulker Box",
+        "Letters": [
+            "Y",
+            "S",
+            "B"
+        ]
+    },
+    {
+        "Name": "Yellow Stained Glass",
+        "Letters": [
+            "Y",
+            "S",
+            "G"
+        ]
+    },
+    {
+        "Name": "Yellow Terracotta",
+        "Letters": [
+            "Y",
+            "T"
+        ]
+    },
+    {
+        "Name": "Yellow Wool",
+        "Letters": [
+            "Y",
+            "W"
+        ]
+    },
+    {
+        "Name": "Yellow Wool Slab",
+        "Letters": [
+            "Y",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Yellow Wool Stairs",
+        "Letters": [
+            "Y",
+            "W",
+            "S"
+        ]
+    },
+    {
+        "Name": "Zombie Head",
+        "Letters": [
+            "Z",
+            "H"
+        ]
+    }
+]
